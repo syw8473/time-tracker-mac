@@ -1,0 +1,4 @@
+# 編譯暫存檔（可用 build.sh 重新產生）
+app/.build/
+*.app/
+.DS_Store
